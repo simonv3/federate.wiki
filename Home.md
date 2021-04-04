@@ -2,7 +2,7 @@ Welcome to the federate wiki!
 
 # Government
 ## Centralization
-*About*: Centralization measures the effects of policies and values on of the community. 100% centralization will cause a charismatic leader to appear and will be game over for the player (though AI will continue playing)
+**About**: Centralization measures the effects of policies and values on of the community. 100% centralization will cause a charismatic leader to appear and will be game over for the player (though AI will continue playing)
 
 *Range*:
 Low: 0 - 33% 
@@ -11,6 +11,7 @@ High: 66% - 99%
 Authoritarian: 100%
 
 ## Happiness
+**About**: Happiness reflects how happy the community is with the current situation. If happiness gets low enough, they might rise up against their most direct rulers. Happiness for a federation is the average of the happiness of the communities of the federation by each population member. 
 *Range*:
 Revolt: 0 - 15%
 Low: 16 - 33% 
@@ -89,6 +90,9 @@ Skills valued in by the members of the federation, and how much effort they put 
 | Self Defense | Palisade | Allows construction of: palisade
 | Philosophy | Ceremonial Burial
 | | Gnosticism |
+| Governance | |
+| | Representation | |
+| | Recall | | 
 
 # Buildings
 | Name | Resources Needed | Effect | Description
@@ -97,7 +101,7 @@ Skills valued in by the members of the federation, and how much effort they put 
 | Village Center | wood +300, brick +50 | centralization +5% |
 | Town Hall | wood +500, stone +100, stone | centralization +10% |
 | City Hall | wood +1000, stone +500 | centralization +15% |
-| Public Forum | wood +100, stone +100 | centralization -5% | Can be built for every 200 residents |
+| Public Forum | wood +100, stone +100 | centralization -5% | Can be built for every 500 residents |
 | Community Center | wood +100, stone +200 | advances +5% |
 | Palisade | wood +100 |
 
