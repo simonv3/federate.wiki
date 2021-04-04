@@ -7,14 +7,27 @@ Welcome to the federate wiki!
 *Range*:
 Low: 0 - 33% 
 Med: 33% - 66% 
-High: 66% + 99%
+High: 66% - 99%
 Authoritarian: 100%
 
+## Happiness
+*Range*:
+Revolt: 0 - 15%
+Low: 16 - 33% 
+Med: 33% - 66% 
+High: 66% - 99%
+
 ## Community
-|Statistics|
-|---|
-|Population|
-|Resources|
+Each community statistic gets cummulated for the federation. 
+
+|Statistics| |
+|---|-|
+|Population| |
+|Resources| |
+
+## Opinions
+
+Each community has an opinion of each other community. If a community is a part of a federation, they will have an opinion of that federation too. 
 
 ## Possible modifiers
 |Modifier|
@@ -39,10 +52,10 @@ Skills valued in by the members of the federation, and how much effort they put 
 
 # Values
 
-| Name | Effects |
-|-|-|
+| Name | Effects | Likes | Dislikes |
+|-|-|-|-|
 | Diligence | production +2, learning +1 |
-| Federation | -10% centralization |
+| Federation | -10% centralization | Federation | Inward Focused | 
 | Surplus Growth | + 10% centralization, +1 production |
 | Happiness | learning +1, culture +2, militancy -1 |
 | Environment | Production -1, Culture +2 |
@@ -51,6 +64,7 @@ Skills valued in by the members of the federation, and how much effort they put 
 | Markets | +10% centralization, +2 trade |
 | Security | +10% centralization |
 | Oration | +1 trade, +2 diplomacy |
+| Inward Focused | +1 militancy, -1 diplomacy, -1 federation | | Federation 
 
 # Resources 
 
@@ -66,21 +80,25 @@ Skills valued in by the members of the federation, and how much effort they put 
 
 # 
 
-# Technologies
+# Advances
 | Bucket | Technology | Effects |
 | - |-|-|
-| Administration | Accounting | trade +1
+| Administration | Writing | culture +1 |
+| | Accounting | trade +1 |
+| | 
 | Self Defense | Palisade | Allows construction of: palisade
-| Philosophy | Gnosticism |
-| 
+| Philosophy | Ceremonial Burial
+| | Gnosticism |
 
 # Buildings
 | Name | Resources Needed | Effect | Description
 | - | -|-|-|
-| Granary | wood +100 |
-| Village Center | wood +300, brick +50 |
-| Town Hall | wood +500, stone +100, stone |
-| City Hall | wood +1000, stone +500 |
+| Granary | wood +100 | happiness +5% |
+| Village Center | wood +300, brick +50 | centralization +5% |
+| Town Hall | wood +500, stone +100, stone | centralization +10% |
+| City Hall | wood +1000, stone +500 | centralization +15% |
+| Public Forum | wood +100, stone +100 | centralization -5% | Can be built for every 200 residents |
+| Community Center | wood +100, stone +200 | advances +5% |
 | Palisade | wood +100 |
 
 # 
