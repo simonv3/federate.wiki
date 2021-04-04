@@ -1,37 +1,56 @@
 Welcome to the federate wiki!
 
 # Government
+## Centralization
+*About*: Centralization measures the effects of policies and values on of the community. 100% centralization will cause a charismatic leader to appear and will be game over for the player (though AI will continue playing)
 
-| Modifiers | _ | _| _| _|
-| - | - |-|-|-|
-| Centralization | Low | Medium | High | Feudal |
-| Effect: | Production -2, Militancy +2, Happiness +2 | Happiness -1 | Production +2, Militancy +2, Happiness -2 | 
-| Range: | 0 - 33% | 33% - 66% | 66% + 99% | 100%
+*Range*:
+Low: 0 - 33% 
+Med: 33% - 66% 
+High: 66% + 99%
+Authoritarian: 100%
+
+## Community
+|Statistics|
+|---|
+|Population|
+|Resources|
+
+## Possible modifiers
+|Modifier|
+|---|
+|growing|
+|looted|
+|under siege|
 
 
 # Skills
+
+Skills valued in by the members of the federation, and how much effort they put into them. These are randomly assigned at game start and can be changed through values, technologies, and buildings.
 
 | Skill | Effects |
 | ------ | ----- |
 | Learning | Is the primary skill used for learning new technologies and philosophies. |
 | Production | Is the primary skill used for growing reserves | 
-| Oration | Is the primary skill associated with interacting with other communities |
-| Militancy | Determines a communities readiness to commit themselves to a specific cause | 
+| Diplomacy | Is the primary skill associated with interacting with other communities |
+| Militancy | Determines a communities readiness to commit themselves to a specific cause, this can be building something, or defending themselves against an outside group | 
 | Trade | Is the ability to build networks of exchange across your region |
+| Culture | Is the measure of how much a community values arts, culture, and creativity |
 
 # Values
 
 | Name | Effects |
 |-|-|
-| Diligence | |
-| Federation | |
-| Surplus Growth | |
-| Happiness | |
-| Environment | |
-| Inclusion | |
-| Culture | |
-| Markets | |
-| Security | |
+| Diligence | production +2, learning +1 |
+| Federation | -10% centralization |
+| Surplus Growth | + 10% centralization, +1 production |
+| Happiness | learning +1, culture +2, militancy -1 |
+| Environment | Production -1, Culture +2 |
+| Inclusion | Culture +1, -10% centralization |
+| Culture | -10% centralization, +1 oration |
+| Markets | +10% centralization, +2 trade |
+| Security | +10% centralization |
+| Oration | +1 trade, +2 diplomacy |
 
 # Resources 
 
@@ -48,18 +67,20 @@ Welcome to the federate wiki!
 # 
 
 # Technologies
-| Bucket |
-| - |
-| Administration | 
-| Self Defense |
-| Philosophy |
+| Bucket | Technology | Effects |
+| - |-|-|
+| Administration | Accounting | trade +1
+| Self Defense | Palisade | Allows construction of: palisade
+| Philosophy | Gnosticism |
+| 
 
 # Buildings
-| Name |
-| - |
-| Granary |
-| Village Center |
-| Town Hall |
-| City Hall |
+| Name | Resources Needed | Effect | Description
+| - | -|-|-|
+| Granary | wood +100 |
+| Village Center | wood +300, brick +50 |
+| Town Hall | wood +500, stone +100, stone |
+| City Hall | wood +1000, stone +500 |
+| Palisade | wood +100 |
 
 # 
